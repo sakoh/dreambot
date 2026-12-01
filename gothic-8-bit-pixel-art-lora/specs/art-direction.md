@@ -1,4 +1,4 @@
-# Gothic 8-Bit Plus v1.0
+# Gothic 8-bit pixel art v1.0
 
 At 320 × 180, a hunter with a lantern should read from the shape of the hood, the bent arm and one warm patch of light. Aim for equal influence from NES silhouette design and GBA color composition. This is a proposed standard for visual approval.
 

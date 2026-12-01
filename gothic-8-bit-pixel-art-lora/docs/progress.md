@@ -21,12 +21,14 @@ The restricted shell initially hid Metal, blocked the uv cache lock and denied l
 
 ```sh
 uv run dreambot doctor
-.venv/bin/pytest -q tests gothic8plus-lora/scripts/test_pixels.py
-.venv/bin/ruff check gothic8plus-lora/scripts
-.venv/bin/ruff format --check gothic8plus-lora/scripts
-.venv/bin/mflux-train --config gothic8plus-lora/training/checkpoints/pilot-v1/config.json --dry-run
-.venv/bin/dreambot loras info gothic8plus
+.venv/bin/pytest -q tests gothic-8-bit-pixel-art-lora/scripts/test_pixels.py
+.venv/bin/ruff check gothic-8-bit-pixel-art-lora/scripts
+.venv/bin/ruff format --check gothic-8-bit-pixel-art-lora/scripts
+.venv/bin/mflux-train --config gothic-8-bit-pixel-art-lora/training/checkpoints/pilot-v1/config.json --dry-run
+.venv/bin/dreambot loras info gothic-8-bit-pixel-art
 pmset -g therm
 ```
 
 **Pending decision.** User visual approval of the proposed 50/50 style and reference set is outstanding. The adapter is available for local concept work. Animation consistency, sustained training thermals and reliability across more seeds remain unverified. The next experiment is described in the [evaluation report](evaluation.md).
+
+The public style name is **Gothic 8-bit pixel art**, with Dreambot ID `gothic-8-bit-pixel-art`. The compatibility link at `gothic8plus-lora` resolves paths embedded in earlier local checkpoints. Recorded captions and prompts retain their training trigger.

@@ -71,7 +71,7 @@ async def run(mode):
                             ]
                         )
                     else:
-                        cases = [("adapter", "--lora gothic8plus:0.75", [])]
+                        cases = [("adapter", "--lora gothic-8-bit-pixel-art:0.75", [])]
                     items = []
                     for label, flags, attached in cases:
                         prompt = (
@@ -81,7 +81,7 @@ async def run(mode):
                         if label == "adapter":
                             from PIL import Image, ImageChops
 
-                            prompt = "a lantern bearer under a stone arch, side-view gothic pixel art --raw --seed 4291 --n 1 --lora gothic8plus:0.75"
+                            prompt = "a lantern bearer under a stone arch, side-view gothic pixel art --raw --seed 4291 --n 1 --lora gothic-8-bit-pixel-art:0.75"
                             cli_out = home / "cli-output"
                             subprocess.run(
                                 [
@@ -117,7 +117,7 @@ async def run(mode):
                         (dest / f"{label}.png").write_bytes(result.content)
                         if label == "adapter":
                             if (
-                                job["loras"] != [{"name": "gothic8plus", "scale": 0.75}]
+                                job["loras"] != [{"name": "gothic-8-bit-pixel-art", "scale": 0.75}]
                                 or job["model"] != MODEL
                             ):
                                 raise ValueError("Web planner selected unexpected LoRA or base")

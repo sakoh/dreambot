@@ -1,22 +1,22 @@
-# Gothic 8-Bit Plus
+# Gothic 8-bit pixel art
 
-A local Dreambot art pipeline for original gothic action-platformer concepts. The pilot LoRA is installed as **gothic8plus** for **flux2-klein-4b**. It uses a 52-color reference palette, four-step Klein inference, and an independent native-size asset conversion and validation pass.
+A local Dreambot art pipeline for original gothic action-platformer concepts. The pilot LoRA is installed as **Gothic 8-bit pixel art** for **flux2-klein-4b**. It uses a 52-color reference palette, four-step Klein inference, and an independent native-size asset conversion and validation pass.
 
 ## Use the installed adapter
 
-From the Dreambot checkout, try this prompt. Dreambot selects the registered base and inserts the trigger automatically.
+From the Dreambot checkout, try this prompt. The library ID is `gothic-8-bit-pixel-art`. Dreambot selects the registered base and inserts the original training trigger `gothic8plus` automatically.
 
 ```sh
-uv run --frozen dreambot imagine --no-open "a lantern bearer under a stone arch, side-view gothic pixel art --lora gothic8plus:0.75 --raw --n 1 --seed 4291"
+uv run --frozen dreambot imagine --no-open "a lantern bearer under a stone arch, side-view gothic pixel art --lora gothic-8-bit-pixel-art:0.75 --raw --n 1 --seed 4291"
 ```
 
-In the local web app, select **gothic8plus** in the LoRA picker and adjust the strength on its chip. The prompt above also works in the web prompt bar. Start at 0.75. At 1.0, expect larger clusters and simpler backgrounds. The same prompt and seed rendered identical 1024 × 1024 RGB pixels through the CLI and the web app's authenticated generation endpoint during verification.
+In the local web app, select **Gothic 8-bit pixel art** in the LoRA picker and adjust the strength on its chip. The prompt above also works in the web prompt bar. Start at 0.75. At 1.0, expect larger clusters and simpler backgrounds. The same prompt and seed rendered identical 1024 × 1024 RGB pixels through the CLI and the web app's authenticated generation endpoint during verification.
 
 | Local file | Purpose |
 |---|---|
-| `~/Documents/work/open-source/loras/gothic8plus.safetensors` | User's persistent copy |
-| `~/Library/Application Support/Dreambot/loras/gothic8plus.safetensors` | Dreambot library copy, with adjacent registration TOML |
-| `exports/gothic8plus.safetensors` | Worktree export, with adjacent provenance JSON |
+| `~/Documents/work/open-source/loras/gothic-8-bit-pixel-art.safetensors` | User's persistent copy |
+| `~/Library/Application Support/Dreambot/loras/gothic-8-bit-pixel-art.safetensors` | Dreambot library copy, with adjacent registration TOML |
+| `exports/gothic-8-bit-pixel-art.safetensors` | Worktree export, with adjacent provenance JSON |
 | `training/checkpoints/pilot-v1/results/checkpoints/0000024_checkpoint.zip` | Selected complete training state |
 
 All three adapter copies have SHA-256 `059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0`. The selected checkpoint is step 24 from a 32-update pilot. No full training run has been committed to.
@@ -39,7 +39,7 @@ These commands start at the repository root. Run them in the same shell. The nam
 uv sync --frozen --offline
 uv run --frozen --offline dreambot doctor
 source .venv/bin/activate
-cd gothic8plus-lora
+cd gothic-8-bit-pixel-art-lora
 mkdir -p training/logs
 python scripts/render.py candidates > training/logs/generate.log 2>&1
 python scripts/review.py sheet
@@ -67,8 +67,8 @@ python scripts/compare.py smoke
 ```sh
 python scripts/train.py pilot pilot-v1 > training/logs/pilot.log 2>&1
 python scripts/shortlist.py "$runs/pilot-v1" 8 16 24 32
-python scripts/export.py "$runs/pilot-v1" 24 exports/gothic8plus.safetensors
-adapter=exports/gothic8plus.safetensors
+python scripts/export.py "$runs/pilot-v1" 24 exports/gothic-8-bit-pixel-art.safetensors
+adapter=exports/gothic-8-bit-pixel-art.safetensors
 python scripts/render.py full --adapter "$adapter"
 python scripts/render.py half --adapter "$adapter"
 python scripts/render.py zero --only e01 --adapter "$adapter"
@@ -86,8 +86,8 @@ For a config-only check after staging, run `mflux-train --config "$runs/pilot-v1
 ```sh
 library="$HOME/Documents/work/open-source/loras"
 mkdir -p "$library"
-cp -n "$adapter" "$library/gothic8plus.safetensors"
-cmp "$adapter" "$library/gothic8plus.safetensors" && dreambot loras add "$library/gothic8plus.safetensors" --name gothic8plus --base flux2-klein-4b --trigger gothic8plus
+cp -n "$adapter" "$library/gothic-8-bit-pixel-art.safetensors"
+cmp "$adapter" "$library/gothic-8-bit-pixel-art.safetensors" && dreambot loras add "$library/gothic-8-bit-pixel-art.safetensors" --name gothic-8-bit-pixel-art --title "Gothic 8-bit pixel art" --base flux2-klein-4b --trigger gothic8plus
 dreambot loras list
 python scripts/web_check.py adapter
 ```
