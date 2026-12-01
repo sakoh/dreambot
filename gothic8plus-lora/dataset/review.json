@@ -1,0 +1,149 @@
+{
+  "p01": {
+    "caption": "teal-hooded lantern bearer in profile, heavy brown boots, amber light under a dark cowl"
+  },
+  "p02": {
+    "caption": "skeletal guard with a bronze polearm, domed helm, ochre bones in profile"
+  },
+  "p03": {
+    "caption": "hooded skull-faced bell keeper, plum tunic, brass handbell, flat violet shadows"
+  },
+  "p04": {
+    "reject": "splayed feet and heavy torso read as a dragon instead of a bat"
+  },
+  "p05": {
+    "caption": "white-haired traveler stepping right in a long blue coat, forked staff behind the shoulder"
+  },
+  "p06": {
+    "caption": "armored guard holding a round scalloped shield, dark steel outlined in bronze"
+  },
+  "p07": {
+    "caption": "hunched antlered revenant, moss cloak over brown limbs, side-view silhouette"
+  },
+  "p08": {
+    "caption": "hooded acolyte in profile, pale candle and single red sash against navy robes"
+  },
+  "p09": {
+    "caption": "front-facing green stone gargoyle, angular raised wings, squared foreclaws"
+  },
+  "p10": {
+    "reject": "pendulum appears suspended above the owl and the torso loses separation"
+  },
+  "p11": {
+    "reject": "nearly black central silhouette merges wings and torso"
+  },
+  "p12": {
+    "caption": "skeletal antlered stag in profile, amber lantern between its ribs"
+  },
+  "p13": {
+    "caption": "flooded blue cloister, repeated pointed arches, stone walkway across still water"
+  },
+  "p14": {
+    "reject": "view down the corridor recedes too strongly for a side elevation"
+  },
+  "p15": {
+    "caption": "cutaway stone burial niches with candles, mountains under blue moonlight"
+  },
+  "p16": {
+    "caption": "twisted trees framing a small ruined tower, golden ground plane and lavender sky"
+  },
+  "p17": {
+    "caption": "pointed chapel doorway on a broken ledge, single moon against bands of violet sky"
+  },
+  "p18": {
+    "caption": "low castle gatehouse, bronze barred gate and indigo battlements, side elevation"
+  },
+  "p19": {
+    "caption": "green stone urn below a shaft of light, broken wall and dark steps"
+  },
+  "p20": {
+    "caption": "misty woodland path between tree roots, hanging lantern over a shadowed ledge"
+  },
+  "p21": {
+    "caption": "wooden chapel door, copper hinges and a circular brass fitting"
+  },
+  "p22": {
+    "caption": "cluster of golden votives on a dark pedestal, stepped highlights and deep violet ground"
+  },
+  "p23": {
+    "reject": "heavy geometric border and stripes obscure the identity of the lamp"
+  },
+  "p24": {
+    "caption": "short amber flame in an angled iron wall bracket, side elevation"
+  },
+  "p25": {
+    "caption": "slender pointed stone arch with inset molding, front elevation on a dark ground"
+  },
+  "p26": {
+    "caption": "blue stone column with a carved relief and block capital"
+  },
+  "p27": {
+    "caption": "staggered courses of blue ashlar blocks, branching dark cracks and sparse highlights"
+  },
+  "p28": {
+    "reject": "abrupt vertical join and black void interrupt the platform"
+  },
+  "p29": {
+    "caption": "repeating pointed iron fence, bronze finials, two crossbars against violet"
+  },
+  "p30": {
+    "caption": "horizontal stone frieze of plum moon carvings above two brick courses"
+  },
+  "p31": {
+    "caption": "silhouette of castle towers beneath a large crescent, distant violet hills"
+  },
+  "p32": {
+    "caption": "bare black branches against lavender hills, muted amber orb at dusk"
+  },
+  "p33": {
+    "caption": "hazy graveyard between dark cliffs, distant muted blue ridge"
+  },
+  "p34": {
+    "reject": "cyan sky and deep black towers exceed the distant layer contrast target"
+  },
+  "p35": {
+    "caption": "arc of blue spectral flame with a bright cyan rim and scattered sparks"
+  },
+  "p36": {
+    "caption": "spiraling violet wisp with a silver core, compact isolated effect"
+  },
+  "p37": {
+    "caption": "upright bronze reliquary key, violet jewel in a rounded bow"
+  },
+  "p38": {
+    "caption": "heart-shaped violet pendant on a silver chain, isolated centered pickup"
+  },
+  "p39": {
+    "reject": "light flask lacks the desired internal shade structure"
+  },
+  "p40": {
+    "caption": "prowling gray crypt hound in profile, bone-white muzzle and paws"
+  },
+  "p41": {
+    "caption": "shadowed vaulted gallery, sparse amber wall lamps and a raised stone ledge"
+  },
+  "p42": {
+    "caption": "hooded gray ferryman carrying a long oar diagonally across a plain dark field"
+  },
+  "p43": {
+    "reject": "spout and top read as a teapot with an unattached flame"
+  },
+  "p44": {
+    "caption": "slender indigo street lamp with pale amber glass and a pointed iron crown",
+    "matte": true
+  },
+  "p45": {
+    "caption": "small plum bat with triangular ears and spread membranous wings, simple frontal silhouette",
+    "matte": true
+  },
+  "p46": {
+    "caption": "armored scout striding left, red scarf and violet chainmail with a dark steel helmet",
+    "matte": true
+  },
+  "p47": {
+    "reject": "separate outlined buttons read as interface icons"
+  },
+  "p48": {
+    "caption": "three dark pointed archways on a low side-view crypt platform, simplified stone trim"
+  }
+}

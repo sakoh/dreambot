@@ -1,0 +1,482 @@
+[
+  {
+    "id": "p01",
+    "kind": "sprite",
+    "subject": "hooded vampire hunter carrying a copper lantern, short teal traveling cloak",
+    "seed": 81000,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "hooded vampire hunter carrying a copper lantern, short teal traveling cloak. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p02",
+    "kind": "sprite",
+    "subject": "skeletal pikeman with a chipped kettle helmet and a long bronze spear",
+    "seed": 81001,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "skeletal pikeman with a chipped kettle helmet and a long bronze spear. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p03",
+    "kind": "sprite",
+    "subject": "undead bell keeper in a plum tabard, carrying a cracked handbell",
+    "seed": 81002,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "undead bell keeper in a plum tabard, carrying a cracked handbell. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p04",
+    "kind": "sprite",
+    "subject": "winged blue cave bat seen in flight, rust orange eyes",
+    "seed": 81003,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "winged blue cave bat seen in flight, rust orange eyes. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p05",
+    "kind": "sprite",
+    "subject": "silver-haired tracker in an indigo coat, walking with a forked ash staff",
+    "seed": 81004,
+    "split": "validation",
+    "width": 512,
+    "height": 512,
+    "prompt": "silver-haired tracker in an indigo coat, walking with a forked ash staff. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p06",
+    "kind": "sprite",
+    "subject": "armored warden carrying a scalloped iron shield, standing guard",
+    "seed": 81005,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "armored warden carrying a scalloped iron shield, standing guard. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p07",
+    "kind": "sprite",
+    "subject": "antlered revenant in a ragged moss-green cape, hunched posture",
+    "seed": 81006,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "antlered revenant in a ragged moss-green cape, hunched posture. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p08",
+    "kind": "sprite",
+    "subject": "masked acolyte with a tall beeswax candle and a red sash",
+    "seed": 81007,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "masked acolyte with a tall beeswax candle and a red sash. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p09",
+    "kind": "boss",
+    "subject": "crouching gargoyle made of broken green slate with folded wings",
+    "seed": 81008,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "crouching gargoyle made of broken green slate with folded wings. A single large full-body monster sprite, threatening readable silhouette on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p10",
+    "kind": "boss",
+    "subject": "towering clockwork owl warden with a copper pendulum and spread wings",
+    "seed": 81009,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "towering clockwork owl warden with a copper pendulum and spread wings. A single large full-body monster sprite, threatening readable silhouette on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p11",
+    "kind": "boss",
+    "subject": "armored moth queen with crescent markings on indigo wings",
+    "seed": 81010,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "armored moth queen with crescent markings on indigo wings. A single large full-body monster sprite, threatening readable silhouette on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p12",
+    "kind": "boss",
+    "subject": "giant skeletal stag with a wrought iron lantern in its rib cage",
+    "seed": 81011,
+    "split": "validation",
+    "width": 512,
+    "height": 512,
+    "prompt": "giant skeletal stag with a wrought iron lantern in its rib cage. A single large full-body monster sprite, threatening readable silhouette on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p13",
+    "kind": "environment",
+    "subject": "flooded castle cloister, arched stone walkway above still indigo water",
+    "seed": 81012,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "flooded castle cloister, arched stone walkway above still indigo water. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p14",
+    "kind": "environment",
+    "subject": "long torchlit corridor in an abandoned hilltop keep, straight walkable floor",
+    "seed": 81013,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "long torchlit corridor in an abandoned hilltop keep, straight walkable floor. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p15",
+    "kind": "environment",
+    "subject": "underground burial vault with stacked stone niches and small votive candles",
+    "seed": 81014,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "underground burial vault with stacked stone niches and small votive candles. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p16",
+    "kind": "environment",
+    "subject": "haunted yew forest, gnarled trunks beside a ruined bell tower",
+    "seed": 81015,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "haunted yew forest, gnarled trunks beside a ruined bell tower. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p17",
+    "kind": "environment",
+    "subject": "collapsed chapel with a high rose window and one moonlit platform",
+    "seed": 81016,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "collapsed chapel with a high rose window and one moonlit platform. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p18",
+    "kind": "environment",
+    "subject": "castle gatehouse above a dry moat with a raised bronze portcullis",
+    "seed": 81017,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "castle gatehouse above a dry moat with a raised bronze portcullis. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p19",
+    "kind": "environment",
+    "subject": "crypt stair landing, green marble sarcophagus under a narrow skylight",
+    "seed": 81018,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "crypt stair landing, green marble sarcophagus under a narrow skylight. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p20",
+    "kind": "environment",
+    "subject": "foggy woodland bridge framed by roots and a single iron lantern",
+    "seed": 81019,
+    "split": "validation",
+    "width": 640,
+    "height": 368,
+    "prompt": "foggy woodland bridge framed by roots and a single iron lantern. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p21",
+    "kind": "prop",
+    "subject": "tall iron chapel door with a round moon seal and three copper hinges",
+    "seed": 81020,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "tall iron chapel door with a round moon seal and three copper hinges. One isolated game prop in orthographic side view, centered on a flat midnight field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p22",
+    "kind": "prop",
+    "subject": "small cluster of beeswax candles in a blackened brass holder",
+    "seed": 81021,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "small cluster of beeswax candles in a blackened brass holder. One isolated game prop in orthographic side view, centered on a flat midnight field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p23",
+    "kind": "prop",
+    "subject": "square blue glass oil lamp with a copper handle",
+    "seed": 81022,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "square blue glass oil lamp with a copper handle. One isolated game prop in orthographic side view, centered on a flat midnight field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p24",
+    "kind": "prop",
+    "subject": "wall-mounted iron torch in a stone bracket with a short amber flame",
+    "seed": 81023,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "wall-mounted iron torch in a stone bracket with a short amber flame. One isolated game prop in orthographic side view, centered on a flat midnight field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p25",
+    "kind": "prop",
+    "subject": "weathered pointed arch with carved thorn motifs",
+    "seed": 81024,
+    "split": "validation",
+    "width": 512,
+    "height": 512,
+    "prompt": "weathered pointed arch with carved thorn motifs. One isolated game prop in orthographic side view, centered on a flat midnight field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p26",
+    "kind": "prop",
+    "subject": "broken column capital in blue limestone with a raven relief",
+    "seed": 81025,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "broken column capital in blue limestone with a raven relief. One isolated game prop in orthographic side view, centered on a flat midnight field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p27",
+    "kind": "tile",
+    "subject": "side-view blue ashlar wall, rectangular block courses with a few cracks",
+    "seed": 81026,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "side-view blue ashlar wall, rectangular block courses with a few cracks. Modular repeating 2D platformer terrain sample, flat orthographic elevation, flush to the edges. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p28",
+    "kind": "tile",
+    "subject": "moss-covered crypt floor edge and dark packed earth, continuous platform",
+    "seed": 81027,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "moss-covered crypt floor edge and dark packed earth, continuous platform. Modular repeating 2D platformer terrain sample, flat orthographic elevation, flush to the edges. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p29",
+    "kind": "tile",
+    "subject": "repeating gothic iron fence panels with pointed finials",
+    "seed": 81028,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "repeating gothic iron fence panels with pointed finials. Modular repeating 2D platformer terrain sample, flat orthographic elevation, flush to the edges. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p30",
+    "kind": "tile",
+    "subject": "decorative burgundy stone frieze of small carved moons",
+    "seed": 81029,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "decorative burgundy stone frieze of small carved moons. Modular repeating 2D platformer terrain sample, flat orthographic elevation, flush to the edges. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p31",
+    "kind": "background",
+    "subject": "distant castle towers silhouetted beneath a silver crescent moon",
+    "seed": 81030,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "distant castle towers silhouetted beneath a silver crescent moon. Wide side-scrolling parallax layer, low contrast silhouettes, distant scenery. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p32",
+    "kind": "background",
+    "subject": "three staggered layers of bare forest on misty violet ridges",
+    "seed": 81031,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "three staggered layers of bare forest on misty violet ridges. Wide side-scrolling parallax layer, low contrast silhouettes, distant scenery. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p33",
+    "kind": "background",
+    "subject": "far cliffs and low fog across a sunken graveyard",
+    "seed": 81032,
+    "split": "validation",
+    "width": 640,
+    "height": 368,
+    "prompt": "far cliffs and low fog across a sunken graveyard. Wide side-scrolling parallax layer, low contrast silhouettes, distant scenery. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p34",
+    "kind": "background",
+    "subject": "parallax skyline of crooked belfries under pale blue clouds",
+    "seed": 81033,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "parallax skyline of crooked belfries under pale blue clouds. Wide side-scrolling parallax layer, low contrast silhouettes, distant scenery. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p35",
+    "kind": "effect",
+    "subject": "single compact burst of ghost-blue embers shaped like a crescent",
+    "seed": 81034,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "single compact burst of ghost-blue embers shaped like a crescent. One isolated magical effect sprite, on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p36",
+    "kind": "effect",
+    "subject": "small curling violet wisp with a bright silver core",
+    "seed": 81035,
+    "split": "validation",
+    "width": 512,
+    "height": 512,
+    "prompt": "small curling violet wisp with a bright silver core. One isolated magical effect sprite, on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p37",
+    "kind": "pickup",
+    "subject": "bronze reliquary key with an amethyst inset in its bow",
+    "seed": 81036,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "bronze reliquary key with an amethyst inset in its bow. One centered collectible icon on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p38",
+    "kind": "pickup",
+    "subject": "single ruby heart locket on a short silver chain",
+    "seed": 81037,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "single ruby heart locket on a short silver chain. One centered collectible icon on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p39",
+    "kind": "pickup",
+    "subject": "pale green medicinal flask with a wax stopper",
+    "seed": 81038,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "pale green medicinal flask with a wax stopper. One centered collectible icon on a plain dark field. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p40",
+    "kind": "sprite",
+    "subject": "crypt hound with bone-white muzzle and iron collar, prowling",
+    "seed": 81039,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "crypt hound with bone-white muzzle and iron collar, prowling. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p41",
+    "kind": "environment",
+    "subject": "abandoned scriptorium with amber lamps and a shadowed gallery",
+    "seed": 81040,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "abandoned scriptorium with amber lamps and a shadowed gallery. Wide side-scrolling 2D platformer scene in side elevation, clear foreground ledge, quiet distant layers. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p42",
+    "kind": "sprite",
+    "subject": "skeletal ferryman carrying an oar, long weathered gray coat",
+    "seed": 81041,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "skeletal ferryman carrying an oar, long weathered gray coat. A single full-body side-view character sprite, clear profile, large feet planted, empty flat midnight background. Original gothic pixel art, actual low resolution game screenshot enlarged with nearest neighbor, uniform chunky square pixels, NES silhouettes, GBA moonlit indigo and amber color ramps, flat stepped shadows, sparse highlights, selective outlines. No lettering, no interface."
+  },
+  {
+    "id": "p43",
+    "kind": "prop",
+    "subject": "a squat bronze oil lamp, amber flame above a curved nozzle, large loop handle",
+    "seed": 81042,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "a squat bronze oil lamp, amber flame above a curved nozzle, large loop handle. Original gothic side-scrolling video game pixel art. Strong silhouette, thick simple clusters, restrained amber and violet palette, consistent square pixel grid, three shades per material. Orthographic elevation. No text."
+  },
+  {
+    "id": "p44",
+    "kind": "prop",
+    "subject": "free-standing ornate street lamp on a dark blue post, glowing pale amber glass",
+    "seed": 81043,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "free-standing ornate street lamp on a dark blue post, glowing pale amber glass. Original gothic side-scrolling video game pixel art. Strong silhouette, thick simple clusters, restrained amber and violet palette, consistent square pixel grid, three shades per material. Orthographic elevation. No text."
+  },
+  {
+    "id": "p45",
+    "kind": "sprite",
+    "subject": "a small purple pipistrelle bat, broad membranous wings open around tiny round body, two pointed ears",
+    "seed": 81044,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "a small purple pipistrelle bat, broad membranous wings open around tiny round body, two pointed ears. Original gothic side-scrolling video game pixel art. Strong silhouette, thick simple clusters, restrained amber and violet palette, consistent square pixel grid, three shades per material. Orthographic elevation. No text."
+  },
+  {
+    "id": "p46",
+    "kind": "sprite",
+    "subject": "a lantern scout wearing a crimson scarf over silver chainmail, striding to the left",
+    "seed": 81045,
+    "split": "train",
+    "width": 512,
+    "height": 512,
+    "prompt": "a lantern scout wearing a crimson scarf over silver chainmail, striding to the left. Original gothic side-scrolling video game pixel art. Strong silhouette, thick simple clusters, restrained amber and violet palette, consistent square pixel grid, three shades per material. Orthographic elevation. No text."
+  },
+  {
+    "id": "p47",
+    "kind": "tile",
+    "subject": "modular floor of eight square grey crypt tiles decorated with simple interlocking bronze crosses",
+    "seed": 81046,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "modular floor of eight square grey crypt tiles decorated with simple interlocking bronze crosses. Original gothic side-scrolling video game pixel art. Strong silhouette, thick simple clusters, restrained amber and violet palette, consistent square pixel grid, three shades per material. Orthographic elevation. No text."
+  },
+  {
+    "id": "p48",
+    "kind": "environment",
+    "subject": "moonlit crypt corridor seen from the side, three vaults in a row atop a flat platform",
+    "seed": 81047,
+    "split": "train",
+    "width": 640,
+    "height": 368,
+    "prompt": "moonlit crypt corridor seen from the side, three vaults in a row atop a flat platform. Original gothic side-scrolling video game pixel art. Strong silhouette, thick simple clusters, restrained amber and violet palette, consistent square pixel grid, three shades per material. Orthographic elevation. No text."
+  }
+]

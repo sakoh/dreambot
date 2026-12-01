@@ -1,0 +1,22 @@
+{
+  "sprite": {
+    "errors": [],
+    "opaque_colors": 8,
+    "tile_counts": [],
+    "seam_mismatch": {
+      "vertical": 0.0,
+      "horizontal": 0.0
+    }
+  },
+  "tile": {
+    "errors": [],
+    "opaque_colors": 6,
+    "tile_counts": [
+      6
+    ],
+    "seam_mismatch": {
+      "vertical": 0.0,
+      "horizontal": 0.0
+    }
+  }
+}

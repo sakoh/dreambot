@@ -1,0 +1,9 @@
+/dataset/raw/*
+/dataset/curated/*
+/dataset/validation/*
+/training/*
+/exports/*
+/evaluation/baseline/*
+/evaluation/checkpoints/*
+/.runtime/
+__pycache__/

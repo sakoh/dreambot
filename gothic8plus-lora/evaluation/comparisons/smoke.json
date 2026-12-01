@@ -1,0 +1,22 @@
+{
+  "e01": {
+    "baseline": {
+      "colors": 69153,
+      "master_fraction": 0.0001678466796875,
+      "uniform_4x4": 0.0032958984375,
+      "closest_train": "p37",
+      "thumbnail_mae": 24.392252604166668,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 8434,
+      "master_fraction": 0.0,
+      "uniform_4x4": 0.68597412109375,
+      "closest_train": "p02",
+      "thumbnail_mae": 18.860026041666668,
+      "mae_to_base": 44.126729329427086,
+      "adapter_sha256": "564acb0264e4cf1a09cacebc42f39de7602971c6906489c5dbfcae836603df9f"
+    }
+  }
+}

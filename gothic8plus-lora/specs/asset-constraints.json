@@ -1,0 +1,12 @@
+{
+  "version":"1.0",
+  "screen":[320,180],
+  "sprite":[24,32],
+  "tile":[8,8],
+  "metatile":[16,16],
+  "master_color_limit":128,
+  "sprite_color_limit":8,
+  "tile_color_limit":8,
+  "max_shades_per_material":4,
+  "alpha_values":[0,255]
+}

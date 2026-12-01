@@ -1,0 +1,134 @@
+{
+  "model": "flux2-klein-4b",
+  "repo": "mflux-community/flux2-klein-4b-mflux-q4",
+  "revision": "794cd159538149ad9830848508c31f0ea7088e58",
+  "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0",
+  "dataset_version": "31f2fb5df2dac07edf4e73247baa6fd5a2224a2a6f4c72a9dbf19fce157113e4",
+  "uv_lock_sha256": "659de4f779c0e207374636affbecfef2de88520ee29e11a664b89a7a4c2251f2",
+  "packages": {
+    "dreambot": "0.1.0",
+    "mflux": "0.24.0",
+    "mlx": "0.32.4",
+    "mlx-metal": "0.32.4",
+    "mlx-vlm": "0.7.12",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4",
+    "safetensors": "0.8.0",
+    "torch": "2.15.0"
+  },
+  "cached_models": {
+    "z-image-turbo": [
+      {
+        "repo": "mflux-community/z-image-turbo-mflux-q8",
+        "revision": "4ccff28917346aa9daae49cd3c477cf5260a242c",
+        "quant": "q8"
+      },
+      {
+        "repo": "mflux-community/z-image-turbo-mflux-q4",
+        "revision": "f427e257d8e6ffa03edd4d9ac554a05809da456c",
+        "quant": "q4"
+      }
+    ],
+    "z-image-turbo-controlnet-union-2.1": [
+      {
+        "repo": "mflux-community/z-image-turbo-controlnet-union-2-1-mflux-q8",
+        "revision": "22d15619d158aaf35725dabb8c1998852d444a75",
+        "quant": "q8"
+      }
+    ],
+    "schnell": [
+      {
+        "repo": "black-forest-labs/FLUX.1-schnell",
+        "revision": "741f7c3ce8b383c54771c7003378a50191e9efe9",
+        "quant": "original"
+      }
+    ],
+    "dev": [
+      {
+        "repo": "black-forest-labs/FLUX.1-dev",
+        "revision": "3de623fc3c33e44ffbe2bad470d0f45bccf2eb21",
+        "quant": "original"
+      }
+    ],
+    "flux2-klein-4b": [
+      {
+        "repo": "mflux-community/flux2-klein-4b-mflux-q4",
+        "revision": "794cd159538149ad9830848508c31f0ea7088e58",
+        "quant": "q4"
+      }
+    ],
+    "qwen-image": [
+      {
+        "repo": "mflux-community/qwen-image-2512-mflux-q4",
+        "revision": "f30c76ff30977000ffdc27fafdd4516bb1c3b44e",
+        "quant": "q4"
+      }
+    ],
+    "qwen-image-2.1": [
+      {
+        "repo": "Qwen/Qwen-Image-2.1",
+        "revision": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+        "quant": "original"
+      }
+    ],
+    "ming-image-design": [
+      {
+        "repo": "joeynyc/Ming-Image-0.1-Design-mflux-q8-te5",
+        "revision": "3adb8aaef779f9b3fa4621acebeba97bb4010d42",
+        "quant": "q8"
+      }
+    ],
+    "moss-image-sft": [
+      {
+        "repo": "mflux-community/moss-image-sft-mflux-q8",
+        "revision": "c7c9f94ad909beee13d70a9358ed961e86aa35c9",
+        "quant": "q8"
+      }
+    ],
+    "seedvr2-3b": [
+      {
+        "repo": "numz/SeedVR2_comfyUI",
+        "revision": "09ced71023636e9bc8cdf9cdecfb2625d1e691e8",
+        "quant": "original"
+      }
+    ]
+  },
+  "smoke_resume_max_abs_tensor_difference": 0.0,
+  "smoke_losses": [
+    1.6498286724090576,
+    1.140213966369629,
+    0.6628119349479675,
+    0.7180490493774414,
+    0.6906871795654297,
+    1.2334845066070557,
+    0.2878783941268921,
+    0.23695778846740723
+  ],
+  "selected_step": 24,
+  "adapter_bytes": 5902100,
+  "checkpoint_bytes": 16384771,
+  "control_mae_8bit": {
+    "zero": 1.7402585347493489,
+    "half": 15.426639556884766,
+    "full": 23.11793390909831
+  },
+  "training_images": 32,
+  "validation_images": 6,
+  "candidate_count": 48,
+  "total_updates": 32,
+  "loss_range": [
+    0.1256406605243683,
+    1.8120007514953613
+  ],
+  "grad_norm_range": [
+    0.014854547567665577,
+    4.58548641204834
+  ],
+  "dataset_encode_s": 3.133379706996493,
+  "run_wall_s": 28.285344708000594,
+  "median_update_interval_s": 0.5645157079998171,
+  "peak_mlx_bytes": 16252866722,
+  "peak_rss_bytes": 4914593792,
+  "candidate_median_wall_s": 0.8019413745005295,
+  "candidate_peak_mlx_bytes": 5257551044
+}

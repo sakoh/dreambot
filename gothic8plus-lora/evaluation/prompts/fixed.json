@@ -1,0 +1,79 @@
+[
+  {
+    "id": "e01",
+    "seed": 91370,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, vampire hunter lighting a lantern at a sealed gate, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e02",
+    "seed": 91371,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, skeleton in a patched green robe holding an hourglass, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e03",
+    "seed": 91372,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, ochre bat banking left with one wing raised, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e04",
+    "seed": 91373,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, armored knight carrying a cracked blue pennant, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e05",
+    "seed": 91374,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, gargoyle boss rising from a bell tower roof, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e06",
+    "seed": 91375,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, castle corridor lit by narrow blue windows, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e07",
+    "seed": 91376,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, haunted forest with a dead white birch over the path, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e08",
+    "seed": 91377,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, catacombs below a dry fountain, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e09",
+    "seed": 91378,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, decorative tileset of repeating thistle-carved violet stone, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e10",
+    "seed": 91379,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, three short candles on a stone shelf, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  },
+  {
+    "id": "e11",
+    "seed": 91380,
+    "width": 512,
+    "height": 512,
+    "prompt": "gothic8plus, iron torches flanking an arched door, side-view gothic pixel art, economical clusters, moonlight and amber accents"
+  }
+]

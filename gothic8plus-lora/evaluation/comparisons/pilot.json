@@ -1,0 +1,321 @@
+{
+  "e01": {
+    "baseline": {
+      "colors": 69153,
+      "master_fraction": 0.0001678466796875,
+      "uniform_4x4": 0.0032958984375,
+      "closest_train": "p37",
+      "thumbnail_mae": 24.392252604166668,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 39979,
+      "master_fraction": 0.00083160400390625,
+      "uniform_4x4": 0.01434326171875,
+      "closest_train": "p01",
+      "thumbnail_mae": 18.658528645833332,
+      "mae_to_base": 20.875447591145832,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 60229,
+      "master_fraction": 0.000335693359375,
+      "uniform_4x4": 0.00457763671875,
+      "closest_train": "p01",
+      "thumbnail_mae": 23.283203125,
+      "mae_to_base": 13.316365559895834,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e02": {
+    "baseline": {
+      "colors": 49322,
+      "master_fraction": 0.000156402587890625,
+      "uniform_4x4": 0.13348388671875,
+      "closest_train": "p37",
+      "thumbnail_mae": 17.863932291666668,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 40988,
+      "master_fraction": 0.000148773193359375,
+      "uniform_4x4": 0.19744873046875,
+      "closest_train": "p37",
+      "thumbnail_mae": 15.321614583333334,
+      "mae_to_base": 20.191975911458332,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 45017,
+      "master_fraction": 7.62939453125e-05,
+      "uniform_4x4": 0.134033203125,
+      "closest_train": "p29",
+      "thumbnail_mae": 17.616861979166668,
+      "mae_to_base": 15.069539388020834,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e03": {
+    "baseline": {
+      "colors": 94923,
+      "master_fraction": 5.340576171875e-05,
+      "uniform_4x4": 0.02142333984375,
+      "closest_train": "p29",
+      "thumbnail_mae": 26.576497395833332,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 52877,
+      "master_fraction": 7.62939453125e-05,
+      "uniform_4x4": 0.0670166015625,
+      "closest_train": "p37",
+      "thumbnail_mae": 28.479166666666668,
+      "mae_to_base": 29.963704427083332,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 82668,
+      "master_fraction": 0.0001068115234375,
+      "uniform_4x4": 0.03399658203125,
+      "closest_train": "p29",
+      "thumbnail_mae": 26.170572916666668,
+      "mae_to_base": 21.53759765625,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e04": {
+    "baseline": {
+      "colors": 68463,
+      "master_fraction": 0.00038909912109375,
+      "uniform_4x4": 0.03271484375,
+      "closest_train": "p27",
+      "thumbnail_mae": 24.510416666666668,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 49311,
+      "master_fraction": 0.0002593994140625,
+      "uniform_4x4": 0.09600830078125,
+      "closest_train": "p29",
+      "thumbnail_mae": 22.279947916666668,
+      "mae_to_base": 23.3856201171875,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 62007,
+      "master_fraction": 0.00096893310546875,
+      "uniform_4x4": 0.05133056640625,
+      "closest_train": "p27",
+      "thumbnail_mae": 22.809895833333332,
+      "mae_to_base": 11.332499186197916,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e05": {
+    "baseline": {
+      "colors": 55073,
+      "master_fraction": 0.000469207763671875,
+      "uniform_4x4": 0.04425048828125,
+      "closest_train": "p29",
+      "thumbnail_mae": 30.252278645833332,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 33355,
+      "master_fraction": 1.52587890625e-05,
+      "uniform_4x4": 0.09619140625,
+      "closest_train": "p37",
+      "thumbnail_mae": 32.6572265625,
+      "mae_to_base": 16.788248697916668,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 46454,
+      "master_fraction": 0.000377655029296875,
+      "uniform_4x4": 0.05938720703125,
+      "closest_train": "p29",
+      "thumbnail_mae": 30.5810546875,
+      "mae_to_base": 10.297342936197916,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e06": {
+    "baseline": {
+      "colors": 60108,
+      "master_fraction": 0.000701904296875,
+      "uniform_4x4": 0.00054931640625,
+      "closest_train": "p06",
+      "thumbnail_mae": 18.102213541666668,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 47267,
+      "master_fraction": 0.00177001953125,
+      "uniform_4x4": 0.03875732421875,
+      "closest_train": "p41",
+      "thumbnail_mae": 18.248372395833332,
+      "mae_to_base": 17.593505859375,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 60392,
+      "master_fraction": 0.00051116943359375,
+      "uniform_4x4": 0.00372314453125,
+      "closest_train": "p06",
+      "thumbnail_mae": 18.6240234375,
+      "mae_to_base": 7.504720052083333,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e07": {
+    "baseline": {
+      "colors": 55421,
+      "master_fraction": 3.0517578125e-05,
+      "uniform_4x4": 0.0281982421875,
+      "closest_train": "p21",
+      "thumbnail_mae": 25.740885416666668,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 39705,
+      "master_fraction": 4.1961669921875e-05,
+      "uniform_4x4": 0.04876708984375,
+      "closest_train": "p21",
+      "thumbnail_mae": 27.9140625,
+      "mae_to_base": 17.409098307291668,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 51794,
+      "master_fraction": 2.288818359375e-05,
+      "uniform_4x4": 0.01995849609375,
+      "closest_train": "p21",
+      "thumbnail_mae": 25.736653645833332,
+      "mae_to_base": 8.142130533854166,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e08": {
+    "baseline": {
+      "colors": 56514,
+      "master_fraction": 0.0003509521484375,
+      "uniform_4x4": 0.0,
+      "closest_train": "p37",
+      "thumbnail_mae": 17.48828125,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 46814,
+      "master_fraction": 0.001003265380859375,
+      "uniform_4x4": 0.01220703125,
+      "closest_train": "p06",
+      "thumbnail_mae": 17.738606770833332,
+      "mae_to_base": 14.344278971354166,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 55927,
+      "master_fraction": 0.000316619873046875,
+      "uniform_4x4": 0.0181884765625,
+      "closest_train": "p37",
+      "thumbnail_mae": 18.160807291666668,
+      "mae_to_base": 7.435323079427083,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e09": {
+    "baseline": {
+      "colors": 84697,
+      "master_fraction": 1.1444091796875e-05,
+      "uniform_4x4": 0.0,
+      "closest_train": "p27",
+      "thumbnail_mae": 30.62109375,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 56332,
+      "master_fraction": 3.814697265625e-06,
+      "uniform_4x4": 6.103515625e-05,
+      "closest_train": "p44",
+      "thumbnail_mae": 22.892252604166668,
+      "mae_to_base": 31.86859130859375,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 83153,
+      "master_fraction": 3.0517578125e-05,
+      "uniform_4x4": 0.0,
+      "closest_train": "p27",
+      "thumbnail_mae": 30.388346354166668,
+      "mae_to_base": 15.635091145833334,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e10": {
+    "baseline": {
+      "colors": 67423,
+      "master_fraction": 4.9591064453125e-05,
+      "uniform_4x4": 0.044189453125,
+      "closest_train": "p37",
+      "thumbnail_mae": 23.610677083333332,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 43970,
+      "master_fraction": 7.62939453125e-06,
+      "uniform_4x4": 0.0745849609375,
+      "closest_train": "p37",
+      "thumbnail_mae": 20.9736328125,
+      "mae_to_base": 15.2921142578125,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 61869,
+      "master_fraction": 4.57763671875e-05,
+      "uniform_4x4": 0.05548095703125,
+      "closest_train": "p37",
+      "thumbnail_mae": 22.571940104166668,
+      "mae_to_base": 9.76318359375,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  },
+  "e11": {
+    "baseline": {
+      "colors": 35044,
+      "master_fraction": 0.00057220458984375,
+      "uniform_4x4": 0.00469970703125,
+      "closest_train": "p37",
+      "thumbnail_mae": 17.224609375,
+      "mae_to_base": 0.0,
+      "adapter_sha256": null
+    },
+    "full": {
+      "colors": 27749,
+      "master_fraction": 0.000514984130859375,
+      "uniform_4x4": 0.02410888671875,
+      "closest_train": "p08",
+      "thumbnail_mae": 16.137044270833332,
+      "mae_to_base": 12.235921223958334,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    },
+    "half": {
+      "colors": 35589,
+      "master_fraction": 0.00055694580078125,
+      "uniform_4x4": 0.007568359375,
+      "closest_train": "p15",
+      "thumbnail_mae": 19.043619791666668,
+      "mae_to_base": 7.330098470052083,
+      "adapter_sha256": "059e5cf31615c31205f61cd613516d2f717c7cc9e16a576f5ba62ac6c5746ac0"
+    }
+  }
+}
