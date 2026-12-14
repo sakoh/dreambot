@@ -8,7 +8,7 @@ import { LookbooksPage } from "./lookbooks.js";
 import { OrganizePage } from "./organize.js";
 import { StylesPage } from "./styles.js";
 import { connect, loadFeed, readRoute, refreshApp, useStore } from "./store.js";
-import { Icon, Toasts } from "./ui.js";
+import { Icon, Mascot, Toasts } from "./ui.js";
 
 const PAGES = {
   create: { title: "Create", icon: "create", page: CreatePage },
@@ -21,7 +21,10 @@ function Sidebar() {
   const { route, app, live } = useStore();
   const working = live.size;
   return html`<nav class="sidebar">
-    <a class="brand" href="#/create">Dreambot</a>
+    <a class="brand" href="#/create" aria-label="Dreambot">
+      <${Mascot} size=${44} />
+      <span>Dreambot</span>
+    </a>
     ${Object.entries(PAGES).map(
       ([name, info]) => html`<a key=${name} href=${`#/${name}`} class=${`nav-link ${route === name ? "is-current" : ""}`} aria-current=${route === name ? "page" : undefined}>
         <${Icon} name=${info.icon} /><span>${info.title}</span>

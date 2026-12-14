@@ -1,4 +1,7 @@
-# Dreambot
+<p align="center">
+  <img src="docs/dreambot.png" width="144" height="144" alt="A brass robot wearing a top hat with a crescent moon pin">
+</p>
+<h1 align="center">Dreambot</h1>
 
 A free, open-source alternative to Midjourney that runs **completely locally and privately on your Mac**.
 Text it from **iMessage**, **Discord** or **Telegram**, or open its **web app**; it answers with images made

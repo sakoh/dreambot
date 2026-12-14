@@ -21,7 +21,7 @@ import {
   updateRef,
   useStore,
 } from "./store.js";
-import { Dialog, Empty, Icon, IconButton, Menu, Swatches, copy, dayKey, dayLabel, pictures, splitPrompt } from "./ui.js";
+import { Dialog, Empty, Icon, IconButton, Mascot, Menu, Swatches, copy, dayKey, dayLabel, pictures, splitPrompt } from "./ui.js";
 
 const RATIOS = ["1:1", "4:3", "3:2", "16:9", "2:1", "3:4", "2:3", "9:16"];
 const ROLES = {
@@ -692,10 +692,12 @@ export function CreatePage() {
     !loading &&
     (search
       ? html`<${Empty} title="Nothing matches">No prompt has all of those words in it.<//>`
-      : html`<${Empty} title="Nothing here yet">
-          Type what you want to see and press Enter. Add Midjourney-style parameters at the end if you like:
-          <code>a red fox in the snow --ar 16:9 --stylize 250</code>
-        <//>`)}
+      : html`<div class="empty welcome">
+          <${Mascot} size=${112} />
+          <h3>What would you like to create?</h3>
+          <p>Describe your image above and press Enter. Try a prompt like this one.</p>
+          <code>a brass robot in a top hat, moonlit rooftops --ar 16:9</code>
+        </div>`)}
     ${days.map(
       (day) => html`<section key=${day.key} class="day">
         <h3 class="day-title">${day.label}</h3>

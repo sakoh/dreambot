@@ -274,6 +274,9 @@ button.chip:hover {
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
   font-size: 17px;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -355,6 +358,21 @@ main {
   margin: 12vh auto;
   text-align: center;
   color: var(--muted);
+}
+
+.welcome {
+  margin: clamp(32px, 9vh, 96px) auto;
+}
+
+.welcome .mascot {
+  display: block;
+  margin: 0 auto 18px;
+  filter: drop-shadow(0 4px 20px rgb(240 179 90 / 14%));
+}
+
+.empty.welcome h3 {
+  font-size: 21px;
+  letter-spacing: -0.02em;
 }
 
 .empty h3 {
@@ -1279,9 +1297,18 @@ main {
   }
 
   .sidebar span,
-  .sidebar-foot,
-  .brand {
+  .sidebar-foot {
     display: none;
+  }
+
+  .brand {
+    justify-content: center;
+    padding: 0 0 12px;
+  }
+
+  .brand .mascot {
+    width: 34px;
+    height: 34px;
   }
 
   .nav-link {
@@ -1299,6 +1326,21 @@ main {
 
   .tray-zones {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .prompt-row {
+    flex-wrap: wrap;
+  }
+
+  .prompt-row textarea {
+    order: -1;
+    flex-basis: 100%;
+  }
+
+  .send {
+    margin-left: auto;
   }
 }
 

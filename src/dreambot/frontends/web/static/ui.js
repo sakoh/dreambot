@@ -221,6 +221,10 @@ export function Toasts() {
   </div>`;
 }
 
+export function Mascot({ size }) {
+  return html`<img class="mascot" src=${new URL("./dreambot.png", import.meta.url).href} width=${size} height=${size} alt="" />`;
+}
+
 export function Empty({ title, children }) {
   return html`<div class="empty">
     <h3>${title}</h3>
